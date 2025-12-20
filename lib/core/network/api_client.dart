@@ -9,7 +9,16 @@ import 'package:rumour/core/network/api_result.dart';
 class ApiClient {
   ApiClient._internal(this._client, this._baseUrl);
 
+  static const String _defaultBaseUrl = 'https://randomuser.me';
+
   static final http.Client _sharedClient = http.Client();
+
+  static final ApiClient _instance = ApiClient._internal(
+    _sharedClient,
+    _defaultBaseUrl,
+  );
+
+  static ApiClient get instance => _instance;
 
   final http.Client _client;
   final String _baseUrl;

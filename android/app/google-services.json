@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "33245680534",
+    "project_id": "rumour-4b0bc",
+    "storage_bucket": "rumour-4b0bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33245680534:android:60ed08060ed9915a3083b7",
+        "android_client_info": {
+          "package_name": "com.example.rumour"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7Jd7uEYzEDdR3FFSHkZQZFLYJZAhHO5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

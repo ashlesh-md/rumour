@@ -1,9 +1,12 @@
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:rumour/core/injection/injection.dart';
 import 'package:rumour/core/navigation/app_router.dart';
 import 'package:rumour/core/theme/app_theme.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp();
   Injection().inject();
   runApp(const MainApp());
 }
