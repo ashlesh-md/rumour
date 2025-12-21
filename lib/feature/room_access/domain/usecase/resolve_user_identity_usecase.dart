@@ -1,4 +1,4 @@
-import 'package:rumour/feature/room_access/domain/model/user_identity.dart';
+import 'package:rumour/feature/room_access/domain/model/resolve_user_identity_model.dart';
 import 'package:rumour/feature/room_access/domain/repository/user_repository.dart';
 
 class ResolveUserIdentityUsecase {
@@ -7,17 +7,23 @@ class ResolveUserIdentityUsecase {
   ResolveUserIdentityUsecase({required UserRepository userRepository})
     : _userRepository = userRepository;
 
-  Future<UserIdentity> execute(String roomCode) async {
+  Future<ResolveUserIdentityModel> execute(String roomCode) async {
     final existingIdentity = await _userRepository.getLocalUserIdentity(
       roomCode,
     );
     if (existingIdentity != null) {
-      return existingIdentity;
+      return ResolveUserIdentityModel(
+        identity: existingIdentity,
+        localIdentityExists: true,
+      );
     }
 
     final anonymousIdentity = await _userRepository.generateAnonymousUser();
     await _userRepository.saveLocalUserIdentity(roomCode, anonymousIdentity);
 
-    return anonymousIdentity;
+    return ResolveUserIdentityModel(
+      identity: anonymousIdentity,
+      localIdentityExists: false,
+    );
   }
 }

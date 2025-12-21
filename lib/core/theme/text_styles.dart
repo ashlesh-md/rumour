@@ -97,6 +97,14 @@ class CustomTextStyles {
     height: 1.33,
   );
 
+  static const TextStyle m3BodyMedium = TextStyle(
+    fontFamily: "Urbanist",
+    fontWeight: FontWeight.w400,
+    fontSize: 12,
+    letterSpacing: 0.4,
+    height: 1.33,
+  );
+
   static const TextStyle m3BodySmallEmph = TextStyle(
     fontFamily: "Urbanist",
     fontWeight: FontWeight.w400,
@@ -105,15 +113,6 @@ class CustomTextStyles {
     letterSpacing: 0.4,
     height: 1.33,
   );
-
-  static const TextStyle m3BodyMedium = TextStyle(
-    fontFamily: "Urbanist",
-    fontWeight: FontWeight.w400,
-    fontSize: 14,
-    letterSpacing: 0.25,
-    height: 1.5,
-  );
-
   static const TextStyle m3BodyLarge = TextStyle(
     fontFamily: "Urbanist",
     fontWeight: FontWeight.w400,
@@ -136,6 +135,14 @@ class CustomTextStyles {
     fontSize: 30,
     letterSpacing: 0.0,
     height: 1.2,
+  );
+
+  static const TextStyle m3DisplayLarge = TextStyle(
+    fontFamily: "Urbanist",
+    fontWeight: FontWeight.w900,
+    fontSize: 60,
+    letterSpacing: 0.0,
+    height: 1.0,
   );
 
   static const TextStyle m3DisplayMedium = TextStyle(

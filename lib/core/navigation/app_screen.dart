@@ -1,4 +1,5 @@
 import 'package:rumour/core/navigation/app_router.dart';
+import 'package:rumour/feature/room_access/domain/model/user_identity.dart';
 import 'package:statemachine/statemachine.dart';
 
 sealed class AppScreen extends Screen {
@@ -10,5 +11,12 @@ class RoomAccessScreen extends AppScreen {
 }
 
 class ChatRoomScreen extends AppScreen {
-  ChatRoomScreen() : super(ScreenPaths.chatRoom);
+  UserIdentity identity;
+  String chatRoomCode;
+  bool localIdentityExists;
+  ChatRoomScreen({
+    required this.identity,
+    required this.chatRoomCode,
+    required this.localIdentityExists,
+  }) : super(ScreenPaths.chatRoom);
 }

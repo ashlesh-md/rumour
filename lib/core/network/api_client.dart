@@ -9,7 +9,7 @@ import 'package:rumour/core/network/api_result.dart';
 class ApiClient {
   ApiClient._internal(this._client, this._baseUrl);
 
-  static const String _defaultBaseUrl = 'https://randomuser.me';
+  static const String _defaultBaseUrl = 'https://randomuser.me/api';
 
   static final http.Client _sharedClient = http.Client();
 
@@ -33,7 +33,7 @@ class ApiClient {
           .get(Uri.parse('$_baseUrl$endpoint'), headers: headers)
           .timeout(const Duration(seconds: 10));
 
-      if (response.statusCode >= 200 && response.statusCode < 300) {
+      if (response.statusCode == 200) {
         return Success(parser(jsonDecode(response.body)));
       }
 

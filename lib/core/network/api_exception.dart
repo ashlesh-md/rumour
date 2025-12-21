@@ -13,9 +13,9 @@ class TimeoutApiException extends ApiException {
 
 class ServerException extends ApiException {
   final int code;
-  const ServerException(this.code) : super('Server error: $code');
+  const ServerException(this.code) : super('Server error');
 }
 
 class UnknownApiException extends ApiException {
-  const UnknownApiException() : super('Unknown error');
+  const UnknownApiException() : super('Something went wrong');
 }

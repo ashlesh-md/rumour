@@ -9,6 +9,7 @@ environment:
   sdk: ^3.9.2
 
 dependencies:
+  cloud_firestore: ^6.1.1
   firebase_core: ^4.3.0
   flutter:
     sdk: flutter
@@ -17,11 +18,12 @@ dependencies:
   go_router: ^10.2.0
   http: ^1.6.0
   intl: ^0.20.2
+  lottie: ^3.3.2
   shared_preferences: ^2.5.4
   statemachine:
     git:
       url: https://github.com/ashlesh-md/statemachine.git
-      ref: main
+      ref: d6b89e3e5d800f1dc2bbc1d24ce1d5a33470aac5
   uuid: ^4.5.2
 
 dev_dependencies:
@@ -36,6 +38,7 @@ flutter:
   assets:
     - assets/fonts/
     - assets/icons/
+    - assets/lotties/loading.zip
 
   fonts:
     - family: Urbanist
