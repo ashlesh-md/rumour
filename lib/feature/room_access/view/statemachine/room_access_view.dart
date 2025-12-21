@@ -86,7 +86,7 @@ class RoomAccessView
               ),
             ),
           ),
-          const SizedBox(height: 54),
+          const SizedBox(height: 40),
         ],
       ),
     );
